@@ -6,7 +6,7 @@ Kelompok: Kent Nicholas Tanuwidjaja - 2902567272    Kelas: LB75    Dosen: Selvi 
           Rafael Alonso Tenggana - 2902587822
 
 1. TENTANG APLIKASI
-Aplikasi ini memperkirakan emisi CO2 kendaraan (gram per km) dari spesifikasi
+Aplikasi ini memprediksi emisi CO2 kendaraan (gram per km) dari spesifikasi
 teknisnya, lalu menghitung jejak karbon tahunan (kg CO2 per tahun) dari jarak
 tempuh yang diisi pengguna. Model dilatih dari data peringkat konsumsi bahan
 bakar kendaraan ringan Pemerintah Kanada (dataset CO2 Emissions Canada).

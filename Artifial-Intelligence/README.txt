@@ -6,9 +6,9 @@ Kelompok: Kent Nicholas Tanuwidjaja - 2902567272    Kelas: LB75    Dosen: Selvi 
           Rafael Alonso Tenggana - 2902587822
 
 1. TENTANG APLIKASI
-Aplikasi ini memperkirakan emisi CO2 kendaraan (gram per km) dari spesifikasi
-teknisnya, lalu menghitung jejak karbon tahunan (kg CO2 per tahun) dari jarak
-tempuh yang diisi pengguna. Model dilatih dari data peringkat konsumsi bahan
+Aplikasi ini memprediksi emisi CO2 kendaraan (gram per km) dari spesifikasi
+teknisnya. Setelah itu, aplikasi menghitung jejak karbon tahunan (kg CO2 per tahun) dari jarak
+tempuh yang diisi pengguna. Model aplikasi ini dilatih dari data peringkat konsumsi bahan
 bakar kendaraan ringan Pemerintah Kanada (dataset CO2 Emissions Canada).
 Hasilnya adalah estimasi statistik, bukan pengukuran resmi.
 
@@ -21,7 +21,7 @@ Folder models/ dan outputs/ dibuat otomatis oleh train.py.
 
 3. KEBUTUHAN
 - Python 3.10 atau lebih baru (python.org)
-- Koneksi internet hanya untuk memasang library
+- Koneksi internet memasang library
 - Sistem: Windows, macOS, atau Linux
 
 4. INSTALASI (sekali saja)
